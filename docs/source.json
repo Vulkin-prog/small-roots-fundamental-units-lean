@@ -1,0 +1,25 @@
+{
+  "id": 24443299,
+  "title": "Small roots of split quadratic congruences and fundamental units in a quartic family",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24443299",
+  "conceptdoi": "10.5281/zenodo.24443296",
+  "publication_date": "2026-11-22",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "small-roots-and-fundamental-units.pdf",
+      "url": "https://zenodo.org/api/records/24443299/files/small-roots-and-fundamental-units.pdf/content",
+      "size": 333407,
+      "checksum": "md5:3eafd102be956502419730092be63cb0",
+      "sha256": "c6e065697c37556cd91259b408dff9807fc2d47c2dba64820f7f840ce17dd554"
+    },
+    {
+      "filename": "small-roots-and-fundamental-units-sources.zip",
+      "url": "https://zenodo.org/api/records/24443299/files/small-roots-and-fundamental-units-sources.zip/content",
+      "size": 39504,
+      "checksum": "md5:602464a7a984baadfdd030818665a01f",
+      "sha256": "b80882625849281c7c3b479a6462eb246f5c058b41a9b27aab72d212e8b52e50"
+    }
+  ]
+}

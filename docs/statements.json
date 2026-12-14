@@ -1,0 +1,343 @@
+[
+  {
+    "env": "theorem",
+    "source": "small-roots-and-fundamental-units/small-roots-and-fundamental-units.tex",
+    "start": 209,
+    "end": 217,
+    "labels": [
+      "pell:main",
+      "eq:intro-exceptions"
+    ],
+    "caption": "Exceptional nonfundamental units",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "ced55fab31be22f243f507e4856c8d2157f6874c27dcc86985bb97af2429bbeb"
+  },
+  {
+    "env": "theorem",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 17,
+    "end": 30,
+    "labels": [
+      "roots:main",
+      "roots:mainbound",
+      "roots:normalorder"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 5,
+    "number": "Theorem 2.1",
+    "sha256": "a3e31a99b43f8367d518881af32a5b4781a28b4df26e66c39ce835043a22264e"
+  },
+  {
+    "env": "corollary",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 32,
+    "end": 39,
+    "labels": [
+      "roots:gaussian",
+      "roots:CLT"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 5,
+    "number": "Corollary 2.2",
+    "sha256": "730689d7371e64072c1424c5d51b543814a75d0a2b599d82734998a5ba8fd977"
+  },
+  {
+    "env": "corollary",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 41,
+    "end": 63,
+    "labels": [
+      "roots:shifted",
+      "roots:shiftedfine",
+      "roots:shiftednormal",
+      "roots:shiftedCLT"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 5,
+    "number": "Corollary 2.3",
+    "sha256": "6bce7b3d919057718f94b2b4a88e9f1783399651498abe9ca87593536ca77355"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 92,
+    "end": 110,
+    "labels": [
+      "roots:sieve",
+      "roots:bonferroni",
+      "roots:weightAP"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 6,
+    "number": "Lemma 2.4",
+    "sha256": "70c03b9b5d8574e1cb9f6a92302635d190365015292d1d5c46b0018dea30a892"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 150,
+    "end": 164,
+    "labels": [
+      "roots:weightedcount",
+      "roots:weightedcountbound",
+      "roots:discarddenoms"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 7,
+    "number": "Lemma 2.5",
+    "sha256": "1ea9084511bd2db12312c1b02e5851ca0704ccfbf086397d1fcc1cc65c5f87cf"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 225,
+    "end": 231,
+    "labels": [
+      "roots:typical",
+      "roots:typicalconditions"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 8,
+    "number": "Lemma 2.6",
+    "sha256": "ee2741487112345abdc840acd983db647a7d7b6d432711beb4b2fe475acc982f"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_roots.tex",
+    "start": 303,
+    "end": 313,
+    "labels": [
+      "roots:secondmoment",
+      "roots:Vbound"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 9,
+    "number": "Lemma 2.7",
+    "sha256": "cfe564894c6b64aef089588870a4a61335eb854825de1076c5cb035457fde8ba"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 16,
+    "end": 23,
+    "labels": [
+      "pell:elementary",
+      "pell:identity"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 12,
+    "number": "Lemma 3.1",
+    "sha256": "c401d48e903373875624dd7c46dd449d607d55e8b8a9aae22d2c3b09c2f2e44b"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 63,
+    "end": 85,
+    "labels": [
+      "pell:trace-reduction",
+      "pell:even",
+      "pell:odd",
+      "pell:trace-size"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 13,
+    "number": "Lemma 3.2",
+    "sha256": "1a1608fb2af1caafe0026568c0a0aabe49931866391685bbbfc3ad55d3bc27b5"
+  },
+  {
+    "env": "proposition",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 102,
+    "end": 104,
+    "labels": [
+      "pell:even-count"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 13,
+    "number": "Proposition 3.3",
+    "sha256": "44c51c0d6f9630ada6f6366cdf17d5f338de3ea4d6cf6496a638e1c03bbc6852"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 160,
+    "end": 179,
+    "labels": [
+      "pell:polynomial-data",
+      "pell:discriminant",
+      "pell:class-number"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 14,
+    "number": "Lemma 4.1",
+    "sha256": "db6ac492c59e460d723ae59db4ec69931d716a67bad20194b55ee11a5734f238"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 213,
+    "end": 224,
+    "labels": [
+      "pell:degree-count",
+      "pell:degree-points"
+    ],
+    "caption": "Alp\\\"oge's descent with the field degree retained",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 15,
+    "number": "Lemma 4.2",
+    "sha256": "47e1d915a814c5a22622867e3aaa015d163a967a27fcf3402598969d92e9f053"
+  },
+  {
+    "env": "corollary",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 294,
+    "end": 300,
+    "labels": [
+      "pell:adapted-count",
+      "pell:points"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 16,
+    "number": "Corollary 4.3",
+    "sha256": "b73f3915aa4a116e492afa642bbe71c91f749b3c5fd1f4ae0764619d76edfd21"
+  },
+  {
+    "env": "proposition",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 314,
+    "end": 316,
+    "labels": [
+      "pell:cubes"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 16,
+    "number": "Proposition 4.4",
+    "sha256": "33261aee905ed8d36fae3beacf9ea6faf3fcb0f87c193e8a55427f74d714c127"
+  },
+  {
+    "env": "proposition",
+    "source": "small-roots-and-fundamental-units/part_pell.tex",
+    "start": 366,
+    "end": 375,
+    "labels": [
+      "pell:sector-prop",
+      "pell:sector-density"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 17,
+    "number": "Proposition 5.1",
+    "sha256": "9997894345f290af35cc8f0169bbd327d6a49c8d7a6f304dc85208ef2e85f275"
+  },
+  {
+    "env": "proposition",
+    "source": "small-roots-and-fundamental-units/part_regulators.tex",
+    "start": 29,
+    "end": 35,
+    "labels": [
+      "reg:parametrisation"
+    ],
+    "caption": "A one-to-one parametrisation",
+    "refs": [
+      "eq:reg-field-family"
+    ],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 18,
+    "number": "Proposition 6.1",
+    "sha256": "2c18bdb00dd574769ebb3916b58fa14d9f6f5c3e0f968dbc2e1df012bdc0c2b9"
+  },
+  {
+    "env": "theorem",
+    "source": "small-roots-and-fundamental-units/part_regulators.tex",
+    "start": 75,
+    "end": 88,
+    "labels": [
+      "reg:comparison",
+      "eq:reg-holomorphic"
+    ],
+    "caption": "Holomorphic comparison",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 19,
+    "number": "Theorem 6.2",
+    "sha256": "10aeaeecd5e8aa8811a7fc004aaae8424921450e8c4f3b1b3725c32e3ef52352"
+  },
+  {
+    "env": "corollary",
+    "source": "small-roots-and-fundamental-units/part_regulators.tex",
+    "start": 119,
+    "end": 123,
+    "labels": [
+      "reg:equivalence"
+    ],
+    "caption": "Equivalent local continuations",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 19,
+    "number": "Corollary 6.3",
+    "sha256": "31e9c9eeac598d34f0f6984321294c758a8930f16af533f770f81a2502296703"
+  },
+  {
+    "env": "theorem",
+    "source": "small-roots-and-fundamental-units/part_regulators.tex",
+    "start": 148,
+    "end": 162,
+    "labels": [
+      "reg:criterion",
+      "eq:reg-bounded-primitive"
+    ],
+    "caption": "A sufficient analytic condition",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 20,
+    "number": "Theorem 6.4",
+    "sha256": "1b7c920040812f677648ae97a3c8995ec08ef6b9364482e54df894b5c3b0dd09"
+  },
+  {
+    "env": "lemma",
+    "source": "small-roots-and-fundamental-units/part_regulators.tex",
+    "start": 173,
+    "end": 179,
+    "labels": [
+      "reg:smoothing"
+    ],
+    "caption": "A bounded primitive from local analyticity",
+    "refs": [],
+    "pdf": "small-roots-and-fundamental-units.pdf",
+    "page": 20,
+    "number": "Lemma 6.5",
+    "sha256": "8c47c9b2c4509207d885fcebf8227f52bc3a2a187dda59764de6d44dddc5cd64"
+  }
+]
