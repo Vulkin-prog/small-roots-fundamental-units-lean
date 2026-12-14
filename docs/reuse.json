@@ -1,0 +1,27 @@
+{
+  "SmallRoots/Counting.lean": {
+    "git_blob": "5b2392928f945a7040d3c9905ddc757674394433",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/Counting.lean"
+  },
+  "SmallRoots/GcdTail.lean": {
+    "git_blob": "1e29732bce698328f0ae71f6674ec6fbaa8d5f6f",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/GcdTail.lean"
+  },
+  "SmallRoots/Growth.lean": {
+    "git_blob": "0382afa49c0050cd256e6b9217b9f2704dd99877",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/simultaneous-quadratic-probes-lean/blob/73de9d28d736002e6560cd836cd8ffcb15e0c291/QuadraticProbes/Growth.lean"
+  },
+  "SmallRoots/Kernel.lean": {
+    "git_blob": "6a801b3dc60f46c8b38d55c2c708b5e9c529b4ab",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/Kernel.lean"
+  },
+  "SmallRoots/Quartic.lean": {
+    "git_blob": "93e5859fbab3f2cd65e0b271a4e2b7d98a0ac02a",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/simultaneous-quadratic-probes-lean/blob/73de9d28d736002e6560cd836cd8ffcb15e0c291/QuadraticProbes/Quartic.lean"
+  }
+}

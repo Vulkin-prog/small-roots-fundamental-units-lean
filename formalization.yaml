@@ -1,0 +1,71 @@
+version: v0.4
+project:
+  name: Small roots and fundamental units in a quartic family
+  description: Exact slope identities and frequency matrices, full-order unit powers, exceptional index
+    counts through 20000, a conditional upper bound, natural and logarithmic densities and the signed
+    trace parametrization.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+sources:
+- title: Small roots of split quadratic congruences and fundamental units in a quartic family
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24443299
+  type: paper
+  relationship: formalizes
+  location: Theorem 1.1, Section 2, Lemmas 3.1 and 3.2, Propositions 3.3, 4.4, 5.1 and 6.1.
+  note: Partial coverage. See docs/findings.md for numbered results and unresolved inputs.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Formalize the results, test the counts, simplify the arguments and isolate missing
+      analytic inputs.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Agent cross-check with the article, local verification and independent arithmetic experiments.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Real conjugates with rational coordinates and integrality over the integers model the full order.
+    Least unit means least unit greater than one. Generation is proved.
+  - Section 2 includes arithmetic reductions and an exact Fourier identity. The sieve, the metric estimates
+    and the distributional limits are open.
+  - Theorem 1.1 has a direct lower bound and an upper bound conditional on pointBound. The hyperelliptic
+    descent is missing. The global cube classification uses cubicList. The theorem through 20000 is unconditional.
+  - The Euler product is an ordered limit over primes. The parametrization is by squarefree radicands.
+    The analytic continuation and Tauberian results remain open.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+  relationship: adapts
+  note: 3 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/Vulkin-prog/simultaneous-quadratic-probes-lean/tree/73de9d28d736002e6560cd836cd8ffcb15e0c291
+  relationship: adapts
+  note: 2 modules adapted. See docs/reuse.json for the precise file-level provenance.

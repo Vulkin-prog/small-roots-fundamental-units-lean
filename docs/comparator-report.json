@@ -1,0 +1,118 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc": {"stdout": "checked 26753 declarations\n", "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 26756 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 26756 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 1.6s (index 0.0s), check 7.6s\ncon-leche: stats: check pool: 7.659s wall, 5 workers, 26756 records, busy 37.590s (98.1%); tail 0.176s after the last start, 5 busy then, 0.331s worker-time in it (37.6%)\ncon-leche: stats: peak RSS 0.31 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["SmallRoots.Results.split",
+    "SmallRoots.Results.universal",
+    "SmallRoots.Results.slope_iff",
+    "SmallRoots.Results.denominator_constraint",
+    "SmallRoots.Results.root_minimum",
+    "SmallRoots.Results.integer_witness",
+    "SmallRoots.Results.slope_minimum",
+    "SmallRoots.Results.shifted_minimum",
+    "SmallRoots.Results.five",
+    "SmallRoots.Results.discard",
+    "SmallRoots.Results.gram_crt",
+    "SmallRoots.Results.gram_le",
+    "SmallRoots.Results.gram_diagonal",
+    "SmallRoots.Results.gram_off",
+    "SmallRoots.Results.moment_identity",
+    "SmallRoots.Results.field_large",
+    "SmallRoots.Results.even_part",
+    "SmallRoots.Results.coordinate",
+    "SmallRoots.Results.U_pair",
+    "SmallRoots.Results.plus_minus",
+    "SmallRoots.Results.U_bounds",
+    "SmallRoots.Results.quartic_gap",
+    "SmallRoots.Results.integral_trace",
+    "SmallRoots.Results.unit_gap",
+    "SmallRoots.Results.least_unit",
+    "SmallRoots.Results.generator",
+    "SmallRoots.Results.proper_iff",
+    "SmallRoots.Results.prime_reduction",
+    "SmallRoots.Results.all_powers",
+    "SmallRoots.Results.square_trace",
+    "SmallRoots.Results.square_test",
+    "SmallRoots.Results.tri_shift",
+    "SmallRoots.Results.square_chain",
+    "SmallRoots.Results.square_spacing",
+    "SmallRoots.Results.square_lower",
+    "SmallRoots.Results.square_upper",
+    "SmallRoots.Results.exception_lower",
+    "SmallRoots.Results.odd_trace",
+    "SmallRoots.Results.odd_iff",
+    "SmallRoots.Results.cube_witness",
+    "SmallRoots.Results.cubes",
+    "SmallRoots.Results.twenty_thousand",
+    "SmallRoots.Results.large_power",
+    "SmallRoots.Results.exception_upper",
+    "SmallRoots.Results.even_field_bound",
+    "SmallRoots.Results.sector_fundamental",
+    "SmallRoots.Results.first_index",
+    "SmallRoots.Results.sector_iff",
+    "SmallRoots.Results.at_two",
+    "SmallRoots.Results.at_three",
+    "SmallRoots.Results.four_classes",
+    "SmallRoots.Results.count_product",
+    "SmallRoots.Results.finite_truncation",
+    "SmallRoots.Results.density_odd_lower",
+    "SmallRoots.Results.product_limit",
+    "SmallRoots.Results.natural_density",
+    "SmallRoots.Results.log_of_ordinary",
+    "SmallRoots.Results.logarithmic_density",
+    "SmallRoots.Results.inverse_trace",
+    "SmallRoots.Results.field_bijection",
+    "SmallRoots.Results.signed_identity"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [6918/6988] Built SmallRoots.Model (1.6s)\n✔ [6920/6988] Built SmallRoots.Gram (1.9s)\n✔ [6922/6988] Built SmallRoots.Kernel (1.3s)\n✔ [6924/6988] Built SmallRoots.Algebra (1.9s)\n✔ [6925/6988] Built SmallRoots.Counting (1.8s)\n✔ [6928/6988] Built SmallRoots.Fourier (2.8s)\n✔ [6930/6988] Built SmallRoots.Slopes (2.6s)\n✔ [6932/6988] Built SmallRoots.GcdTail (1.4s)\n✔ [6934/6988] Built SmallRoots.Units (2.2s)\n✔ [6936/6988] Built SmallRoots.Example (2.1s)\n✔ [6938/6988] Built SmallRoots.Growth (3.0s)\n✔ [6940/6988] Built SmallRoots.Tail (2.2s)\n✔ [6942/6988] Built SmallRoots.Quartic (4.1s)\n✔ [6944/6988] Built SmallRoots.Distinguished (2.0s)\n✔ [6946/6988] Built SmallRoots.SquareTrace (2.9s)\n✔ [6948/6988] Built SmallRoots.SquareCount (4.1s)\n✔ [6950/6988] Built SmallRoots.OddTrace (2.3s)\n✔ [6952/6988] Built SmallRoots.Radicand (2.9s)\n✔ [6954/6988] Built SmallRoots.Chain (4.1s)\n✔ [6956/6988] Built SmallRoots.Converse (1.8s)\n✔ [6958/6988] Built SmallRoots.Local (2.2s)\n✔ [6960/6988] Built SmallRoots.Fields (2.9s)\n✔ [6962/6988] Built SmallRoots.Cubes (1.9s)\n✔ [6964/6988] Built SmallRoots.Sector (2.7s)\n✔ [6966/6988] Built SmallRoots.Check (1.8s)\n✔ [6968/6988] Built SmallRoots.Cutoff (2.5s)\n✔ [6970/6988] Built SmallRoots.Sieve (1.5s)\n✔ [6972/6988] Built SmallRoots.Periodic (3.6s)\n✔ [6974/6988] Built SmallRoots.Product (1.7s)\n✔ [6976/6988] Built SmallRoots.Finite (7.4s)\n✔ [6978/6988] Built SmallRoots.Density (2.3s)\n✔ [6980/6988] Built SmallRoots.Abel (1.7s)\n✔ [6982/6988] Built SmallRoots.Lower (2.2s)\n✔ [6984/6988] Built SmallRoots (1.4s)\n✔ [6986/6988] Built Solution (1.0s)\nBuild completed successfully (6988 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [6913/6915] Built Challenge (2.7s)\nwarning: Challenge.lean:188:8: declaration uses `sorry`\nwarning: Challenge.lean:191:8: declaration uses `sorry`\nwarning: Challenge.lean:194:8: declaration uses `sorry`\nwarning: Challenge.lean:198:8: declaration uses `sorry`\nwarning: Challenge.lean:205:8: declaration uses `sorry`\nwarning: Challenge.lean:208:8: declaration uses `sorry`\nwarning: Challenge.lean:212:8: declaration uses `sorry`\nwarning: Challenge.lean:217:8: declaration uses `sorry`\nwarning: Challenge.lean:220:8: declaration uses `sorry`\nwarning: Challenge.lean:223:8: declaration uses `sorry`\nwarning: Challenge.lean:228:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:235:8: declaration uses `sorry`\nwarning: Challenge.lean:239:8: declaration uses `sorry`\nwarning: Challenge.lean:243:8: declaration uses `sorry`\nwarning: Challenge.lean:247:8: declaration uses `sorry`\nwarning: Challenge.lean:250:8: declaration uses `sorry`\nwarning: Challenge.lean:253:8: declaration uses `sorry`\nwarning: Challenge.lean:256:8: declaration uses `sorry`\nwarning: Challenge.lean:259:8: declaration uses `sorry`\nwarning: Challenge.lean:262:8: declaration uses `sorry`\nwarning: Challenge.lean:265:8: declaration uses `sorry`\nwarning: Challenge.lean:269:8: declaration uses `sorry`\nwarning: Challenge.lean:272:8: declaration uses `sorry`\nwarning: Challenge.lean:275:8: declaration uses `sorry`\nwarning: Challenge.lean:278:8: declaration uses `sorry`\nwarning: Challenge.lean:282:8: declaration uses `sorry`\nwarning: Challenge.lean:286:8: declaration uses `sorry`\nwarning: Challenge.lean:290:8: declaration uses `sorry`\nwarning: Challenge.lean:294:8: declaration uses `sorry`\nwarning: Challenge.lean:299:8: declaration uses `sorry`\nwarning: Challenge.lean:303:8: declaration uses `sorry`\nwarning: Challenge.lean:306:8: declaration uses `sorry`\nwarning: Challenge.lean:311:8: declaration uses `sorry`\nwarning: Challenge.lean:315:8: declaration uses `sorry`\nwarning: Challenge.lean:318:8: declaration uses `sorry`\nwarning: Challenge.lean:321:8: declaration uses `sorry`\nwarning: Challenge.lean:324:8: declaration uses `sorry`\nwarning: Challenge.lean:328:8: declaration uses `sorry`\nwarning: Challenge.lean:332:8: declaration uses `sorry`\nwarning: Challenge.lean:335:8: declaration uses `sorry`\nwarning: Challenge.lean:339:8: declaration uses `sorry`\nwarning: Challenge.lean:343:8: declaration uses `sorry`\nwarning: Challenge.lean:347:8: declaration uses `sorry`\nwarning: Challenge.lean:351:8: declaration uses `sorry`\nwarning: Challenge.lean:355:8: declaration uses `sorry`\nwarning: Challenge.lean:359:8: declaration uses `sorry`\nwarning: Challenge.lean:363:8: declaration uses `sorry`\nwarning: Challenge.lean:366:8: declaration uses `sorry`\nwarning: Challenge.lean:369:8: declaration uses `sorry`\nwarning: Challenge.lean:372:8: declaration uses `sorry`\nwarning: Challenge.lean:377:8: declaration uses `sorry`\nwarning: Challenge.lean:381:8: declaration uses `sorry`\nwarning: Challenge.lean:387:8: declaration uses `sorry`\nwarning: Challenge.lean:390:8: declaration uses `sorry`\nwarning: Challenge.lean:393:8: declaration uses `sorry`\nwarning: Challenge.lean:396:8: declaration uses `sorry`\nwarning: Challenge.lean:400:8: declaration uses `sorry`\nwarning: Challenge.lean:405:8: declaration uses `sorry`\nwarning: Challenge.lean:411:8: declaration uses `sorry`\nwarning: Challenge.lean:414:8: declaration uses `sorry`\nBuild completed successfully (6915 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

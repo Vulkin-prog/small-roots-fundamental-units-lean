@@ -1,0 +1,21 @@
+Small roots of split quadratic congruences and fundamental units in a quartic family
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24443299
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+Namespace and imports changed. See docs/reuse.json for all 3 files.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/simultaneous-quadratic-probes-lean/tree/73de9d28d736002e6560cd836cd8ffcb15e0c291
+Namespace and imports changed. See docs/reuse.json for all 2 files.
+
+The software in this repository is distributed under Apache-2.0.
+
+Quartic.lean also includes origin_bounds from QuadraticProbes/Pairs.lean
+at the same revision as QuadraticProbes/Quartic.lean. GcdTail.lean is
+abridged and its counting lemma generalized. The squarefree decomposition
+and quartic definitions have been adapted from the two projects above.

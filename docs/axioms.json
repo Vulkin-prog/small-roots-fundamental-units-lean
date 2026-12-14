@@ -1,0 +1,2777 @@
+{
+  "SmallRoots.A": {
+    "axioms": [],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "def"
+  },
+  "SmallRoots.A_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.A_residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.B": {
+    "axioms": [],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "def"
+  },
+  "SmallRoots.D": {
+    "axioms": [],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.D_mod": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.D_not_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.D_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.K": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.Results.U_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.U_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.at_three": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.at_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.coordinate": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.count_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.cube_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.cubes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.denominator_constraint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.density_odd_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.discard": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.even_field_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.even_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.exception_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.exception_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.field_bijection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.field_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.finite_truncation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.first_index": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.four_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.generator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.gram_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.gram_diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.gram_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.gram_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.integer_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.integral_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.inverse_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.large_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.least_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.log_of_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.logarithmic_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.moment_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.natural_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.odd_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.odd_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.plus_minus": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.prime_reduction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.proper_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.quartic_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.root_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.sector_fundamental": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.sector_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.shifted_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.signed_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.slope_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.slope_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_chain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_spacing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.square_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.tri_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.twenty_thousand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.unit_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.Results.universal": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.U_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_eq_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_field": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_strict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.U_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.abel_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.abel_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.affine_mod": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.at_three": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "SmallRoots/Local.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.at_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Local.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.by_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cancel_right": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.chain": {
+    "axioms": [],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "def"
+  },
+  "SmallRoots.chain_complete": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Chain.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.chain_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.chain_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.chain_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Chain.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.chain_strict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.char_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fourier.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.class_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Growth.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.coarse_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.conjugate_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.conjugates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.conjugates_of_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Converse.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.coord_growth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.coordinate": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.coprime_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_cases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_cover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_fibres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Tail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_nonempty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Counting.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.count_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cover_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cube_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cubes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cubes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cubes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.cubicList": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cubes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.cubic_curve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cubes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.curve": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "def"
+  },
+  "SmallRoots.curve_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.curve_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Converse.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.curve_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.denominator_constraint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "def"
+  },
+  "SmallRoots.density_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.density_odd_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Lower.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.density_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.dickson": {
+    "axioms": [],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "def"
+  },
+  "SmallRoots.dickson_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.difference_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.direction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.direction_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.discard": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Tail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.even_field_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.even_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.exception_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.exception_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "def"
+  },
+  "SmallRoots.family_forward": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.fast": {
+    "axioms": [],
+    "file": "SmallRoots/Check.lean",
+    "kind": "def"
+  },
+  "SmallRoots.fast_eq": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Check.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.fieldUnit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.field_bijection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.field_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.finite_search": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Finite.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.finite_truncation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.firstRoot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.first_index": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Lower.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Example.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.four_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sector.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.four_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sector.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.fundamental": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.fundamental_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.generator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.good": {
+    "axioms": [],
+    "file": "SmallRoots/Check.lean",
+    "kind": "def"
+  },
+  "SmallRoots.good_sound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Check.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.gram": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "def"
+  },
+  "SmallRoots.gram_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.gram_diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.gram_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.gram_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.harmonic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.height_scale": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "def"
+  },
+  "SmallRoots.hits_base": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_code": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.hits_repeat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.index_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.integer_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.integral_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.integral_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.inverse_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.lambda_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.large": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "def"
+  },
+  "SmallRoots.large_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.least_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.local_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.local_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "SmallRoots/Local.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.logSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "def"
+  },
+  "SmallRoots.log_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.log_of_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.logarithmic_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.make_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.matching": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "def"
+  },
+  "SmallRoots.matching_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.moment_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fourier.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.mul_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.natural_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.nonfundamental": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.norm_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.odd_forbidden": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.odd_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Converse.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.odd_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Lower.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.odd_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/OddTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.one_column": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Local.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.origin_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.origins": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.pair_inv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pair_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pair_neg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pair_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pair_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pair_swap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.part_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.part_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.part_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.passes": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "def"
+  },
+  "SmallRoots.pell_five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pell_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Growth.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.period": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "def"
+  },
+  "SmallRoots.period_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.periodic": {
+    "axioms": [],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "def"
+  },
+  "SmallRoots.periodic_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.periodic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Periodic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.plus_minus": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.pointBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "def"
+  },
+  "SmallRoots.point_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Cutoff.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.positive_norm_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.prime_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Finite.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.prime_reduction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Distinguished.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.primesTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "def"
+  },
+  "SmallRoots.productTo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "def"
+  },
+  "SmallRoots.product_decreases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.product_initial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.product_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.product_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.product_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.proper_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.q": {
+    "axioms": [],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "def"
+  },
+  "SmallRoots.quartic_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.quartic_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Quartic.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.rational_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.rational_linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Converse.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.rational_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.real_discriminant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.real_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Converse.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.regular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "def"
+  },
+  "SmallRoots.remove_square_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.residues": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "def"
+  },
+  "SmallRoots.residues_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.rootSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fourier.lean",
+    "kind": "def"
+  },
+  "SmallRoots.root_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.root_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fourier.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.roots": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.sample_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.scan": {
+    "axioms": [],
+    "file": "SmallRoots/Check.lean",
+    "kind": "def"
+  },
+  "SmallRoots.scan_sound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Check.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "def"
+  },
+  "SmallRoots.sector_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector_fundamental": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Radicand.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sector_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sector.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.separated_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.sf_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sf_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sf_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.shifted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.shifted_criterion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.shifted_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "def"
+  },
+  "SmallRoots.sift_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sift_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Density.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.sift_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.signed_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Fields.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.signs_ne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.skip_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Lower.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.slope_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.slope_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.slopes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "def"
+  },
+  "SmallRoots.small_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Finite.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.split_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Gram.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.split_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Local.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_chain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Chain.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_from_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_spacing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Chain.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Tail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.square_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.squarefree_nonsquare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.squares_exceptional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareCount.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.telescoping": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.telescoping_step": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.through_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Product.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Abel.lean",
+    "kind": "def"
+  },
+  "SmallRoots.trace_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.tri": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.tri_coord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.tri_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/SquareTrace.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.tri_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Chain.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.twenty_thousand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Finite.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Growth.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.two_forbidden": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Sieve.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Kernel.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.unitPair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Model.lean",
+    "kind": "def"
+  },
+  "SmallRoots.unit_div": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Algebra.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.unit_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.unit_pow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SmallRoots/Units.lean",
+    "kind": "theorem"
+  },
+  "SmallRoots.universal": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SmallRoots/Slopes.lean",
+    "kind": "theorem"
+  }
+}
